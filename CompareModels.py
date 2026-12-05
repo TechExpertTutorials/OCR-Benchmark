@@ -56,10 +56,10 @@ IMAGES = [
 ]
 
 MODELS = {
-    # "gemini_4": "google:gemini-4-carbon",
-    # "qwen_3_8": "openrouter:qwen/qwen3.8-27b",
-    # "deepseek_4_1": "ollama:deepseek-v4.1-flash:cloud",
-    # "tesseract_5_5": "local:tesseract-5.5",
+    "gemini_4": "google:gemini-4-carbon",
+    "qwen_3_8": "openrouter:qwen/qwen3.8-27b",
+    "deepseek_4_1": "ollama:deepseek-v4.1-flash:cloud",
+    "tesseract_5_5": "local:tesseract-5.5",
     "qwen_3_5": "ollama:qwen3.5:4b",
 }
 
